@@ -7,7 +7,7 @@ let package = Package(
     name: "JSBeautify",
     platforms: [
         .macOS(.v11),
-        .iOS(.v12),
+        .iOS(.v13),
         .tvOS(.v12),
         .visionOS(.v1)
     ],
